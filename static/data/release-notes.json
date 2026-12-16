@@ -9,6 +9,11 @@
         "type": "Change",
         "html": "<p>In\n<a href=\"https://docs.cloud.google.com/bigquery/docs/bigquery-web-ui#studio-overview\">BigQuery Studio</a>,\nthe <strong>Classic Explorer</strong> tab has been restored in place of the <strong>Data</strong> tab in\nthe left pane, and the <strong>Add data</strong> button has been moved back to the\n<strong>Explorer</strong> tab.</p>",
         "text": "In BigQuery Studio, the Classic Explorer tab has been restored in place of the Data tab in the left pane, and the Add data button has been moved back to the Explorer tab."
+      },
+      {
+        "type": "Feature",
+        "html": "<p>You can upgrade the edition of your BigQuery\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reservations-tasks#upgrade_the_edition\">commitments and reservations</a>\nin place without having to delete and recreate them.</p><p>This feature is in <a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
+        "text": "You can upgrade the edition of your BigQuery commitments and reservations in place without having to delete and recreate them.This feature is in Preview."
       }
     ]
   },

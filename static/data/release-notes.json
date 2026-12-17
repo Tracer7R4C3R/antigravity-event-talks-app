@@ -1,6 +1,29 @@
 [
   {
     "id": 0,
+    "date": "December 16, 2026",
+    "updated": "2026-12-16T00:00:00-08:00",
+    "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026",
+    "updates": [
+      {
+        "type": "Feature",
+        "html": "<p>You can use the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/create-data-agents#review-agent-recommendations\">recommendation hub</a>\nin the conversational analytics agent editor\nto review and apply system-generated\nrecommendations to improve your data agent's accuracy and\ncoverage. Recommendations can improve your agent's instructions,\nknowledge sources, verified queries, and glossary terms.</p><p>This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+        "text": "You can use the recommendation hub in the conversational analytics agent editor to review and apply system-generated recommendations to improve your data agent's accuracy and coverage. Recommendations can improve your agent's instructions, knowledge sources, verified queries, and glossary terms.This feature is generally available (GA)."
+      },
+      {
+        "type": "Feature",
+        "html": "<p>You can now use the single query syntax when you call the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions#vector_search\"><code>VECTOR_SEARCH</code> function</a>\nto improve query performance when you search for a single vector. This feature\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+        "text": "You can now use the single query syntax when you call the VECTOR_SEARCH function to improve query performance when you search for a single vector. This feature is generally available (GA)."
+      },
+      {
+        "type": "Feature",
+        "html": "<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics\">Conversational analytics</a>\nnow supports the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-metrics\"><code>ML.METRICS</code> function</a>\nto compute evaluation metrics for machine learning classification or regression\ntasks on any table or query that contains actual and predicted values. This\nfunction is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
+        "text": "Conversational analytics now supports the ML.METRICS function to compute evaluation metrics for machine learning classification or regression tasks on any table or query that contains actual and predicted values. This function is in Preview."
+      }
+    ]
+  },
+  {
+    "id": 1,
     "date": "December 15, 2026",
     "updated": "2026-12-15T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_15_2026",
@@ -18,7 +41,7 @@
     ]
   },
   {
-    "id": 1,
+    "id": 2,
     "date": "December 14, 2026",
     "updated": "2026-12-14T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_14_2026",
@@ -41,7 +64,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "date": "December 10, 2026",
     "updated": "2026-12-10T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_10_2026",
@@ -59,7 +82,7 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "date": "December 09, 2026",
     "updated": "2026-12-09T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026",
@@ -87,7 +110,7 @@
     ]
   },
   {
-    "id": 4,
+    "id": 5,
     "date": "December 07, 2026",
     "updated": "2026-12-07T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_07_2026",
@@ -100,7 +123,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 6,
     "date": "December 03, 2026",
     "updated": "2026-12-03T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_03_2026",
@@ -113,7 +136,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 7,
     "date": "December 02, 2026",
     "updated": "2026-12-02T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_02_2026",
@@ -126,7 +149,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 8,
     "date": "December 01, 2026",
     "updated": "2026-12-01T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
@@ -139,7 +162,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 9,
     "date": "November 25, 2026",
     "updated": "2026-11-25T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_25_2026",
@@ -157,7 +180,7 @@
     ]
   },
   {
-    "id": 9,
+    "id": 10,
     "date": "November 24, 2026",
     "updated": "2026-11-24T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026",
@@ -180,7 +203,7 @@
     ]
   },
   {
-    "id": 10,
+    "id": 11,
     "date": "November 23, 2026",
     "updated": "2026-11-23T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026",
@@ -203,7 +226,7 @@
     ]
   },
   {
-    "id": 11,
+    "id": 12,
     "date": "November 19, 2026",
     "updated": "2026-11-19T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026",
@@ -231,7 +254,7 @@
     ]
   },
   {
-    "id": 12,
+    "id": 13,
     "date": "November 18, 2026",
     "updated": "2026-11-18T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_18_2026",
@@ -254,7 +277,7 @@
     ]
   },
   {
-    "id": 13,
+    "id": 14,
     "date": "November 17, 2026",
     "updated": "2026-11-17T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_17_2026",
@@ -282,7 +305,7 @@
     ]
   },
   {
-    "id": 14,
+    "id": 15,
     "date": "November 16, 2026",
     "updated": "2026-11-16T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_16_2026",
@@ -295,7 +318,7 @@
     ]
   },
   {
-    "id": 15,
+    "id": 16,
     "date": "November 13, 2026",
     "updated": "2026-11-13T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_13_2026",
@@ -308,7 +331,7 @@
     ]
   },
   {
-    "id": 16,
+    "id": 17,
     "date": "November 12, 2026",
     "updated": "2026-11-12T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_12_2026",
@@ -326,7 +349,7 @@
     ]
   },
   {
-    "id": 17,
+    "id": 18,
     "date": "November 11, 2026",
     "updated": "2026-11-11T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_11_2026",
@@ -354,7 +377,7 @@
     ]
   },
   {
-    "id": 18,
+    "id": 19,
     "date": "November 10, 2026",
     "updated": "2026-11-10T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_10_2026",
@@ -372,7 +395,7 @@
     ]
   },
   {
-    "id": 19,
+    "id": 20,
     "date": "November 09, 2026",
     "updated": "2026-11-09T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_09_2026",
@@ -400,7 +423,7 @@
     ]
   },
   {
-    "id": 20,
+    "id": 21,
     "date": "November 06, 2026",
     "updated": "2026-11-06T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_06_2026",
@@ -423,7 +446,7 @@
     ]
   },
   {
-    "id": 21,
+    "id": 22,
     "date": "November 05, 2026",
     "updated": "2026-11-05T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_05_2026",
@@ -451,7 +474,7 @@
     ]
   },
   {
-    "id": 22,
+    "id": 23,
     "date": "November 03, 2026",
     "updated": "2026-11-03T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_03_2026",
@@ -469,7 +492,7 @@
     ]
   },
   {
-    "id": 23,
+    "id": 24,
     "date": "November 02, 2026",
     "updated": "2026-11-02T00:00:00-08:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026",
@@ -512,7 +535,7 @@
     ]
   },
   {
-    "id": 24,
+    "id": 25,
     "date": "October 30, 2026",
     "updated": "2026-10-30T00:00:00-07:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_30_2026",
@@ -525,7 +548,7 @@
     ]
   },
   {
-    "id": 25,
+    "id": 26,
     "date": "October 22, 2026",
     "updated": "2026-10-22T00:00:00-07:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_22_2026",
@@ -538,7 +561,7 @@
     ]
   },
   {
-    "id": 26,
+    "id": 27,
     "date": "October 21, 2026",
     "updated": "2026-10-21T00:00:00-07:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_21_2026",
@@ -551,7 +574,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 28,
     "date": "October 16, 2026",
     "updated": "2026-10-16T00:00:00-07:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_16_2026",
@@ -564,7 +587,7 @@
     ]
   },
   {
-    "id": 28,
+    "id": 29,
     "date": "October 15, 2026",
     "updated": "2026-10-15T00:00:00-07:00",
     "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_15_2026",
@@ -583,39 +606,6 @@
         "type": "Feature",
         "html": "<p>You can <a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations/#export-answer\">export a conversational analytics agent's answer</a>,\nincluding text, visualizations, tables, and citations, to a PDF or CSV file.\nThis feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
         "text": "You can export a conversational analytics agent's answer, including text, visualizations, tables, and citations, to a PDF or CSV file. This feature is generally available (GA)."
-      }
-    ]
-  },
-  {
-    "id": 29,
-    "date": "October 14, 2026",
-    "updated": "2026-10-14T00:00:00-07:00",
-    "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-    "updates": [
-      {
-        "type": "Feature",
-        "html": "<p>The Apache Hive catalog endpoint in the Lakehouse runtime catalog is now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a> (GA).\nThis integration lets you use the metastore as a serverless, central metadata\nlayer, enabling seamless data sharing and unified querying across Apache Spark,\nApache Hive, and BigQuery.</p><p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/about-spark-hive-metastore\">About the Hive catalog\nendpoint</a> and <a href=\"https://docs.cloud.google.com/lakehouse/docs/use-spark-hive-metastore\">Set up Spark and Hive\nwith the Lakehouse runtime\ncatalog</a>.</p>",
-        "text": "The Apache Hive catalog endpoint in the Lakehouse runtime catalog is now generally available (GA). This integration lets you use the metastore as a serverless, central metadata layer, enabling seamless data sharing and unified querying across Apache Spark, Apache Hive, and BigQuery.For more information, see About the Hive catalog endpoint and Set up Spark and Hive with the Lakehouse runtime catalog."
-      },
-      {
-        "type": "Feature",
-        "html": "<p>Metadata migration from Dataproc Metastore to Lakehouse is now <a href=\"https://cloud.google.com/products#product-launch-stages\">generally\navailable</a> (GA). You\ncan perform a one-time backfill migration or dry run to migrate metadata from a\nDataproc Metastore service to an Apache Iceberg REST catalog endpoint or a Hive\ncatalog endpoint using the Google Cloud console, the gcloud CLI, or the REST\nAPI.</p><p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-dataproc-metastore\">Migrate metadata from Dataproc Metastore to\nLakehouse</a>.</p>",
-        "text": "Metadata migration from Dataproc Metastore to Lakehouse is now generally available (GA). You can perform a one-time backfill migration or dry run to migrate metadata from a Dataproc Metastore service to an Apache Iceberg REST catalog endpoint or a Hive catalog endpoint using the Google Cloud console, the gcloud CLI, or the REST API.For more information, see Migrate metadata from Dataproc Metastore to Lakehouse."
-      },
-      {
-        "type": "Feature",
-        "html": "<p>Conversational analytics now lets you\n<a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations#converse_with_a_data_source_using_the_agents_page\">create a conversation</a>\nwith all of the data sources in multiple projects, or create a conversation\nwith a <a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations#datasets\">dataset</a>. These features\nare\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-        "text": "Conversational analytics now lets you create a conversation with all of the data sources in multiple projects, or create a conversation with a dataset. These features are generally available (GA)."
-      },
-      {
-        "type": "Feature",
-        "html": "<p>You can publish a <a href=\"https://docs.cloud.google.com/bigquery/docs/create-data-agents#publish-agent-gemini-enterprise\">BigQuery Conversational Analytics agent in Gemini\nEnterprise</a>.\nThis feature is now <a href=\"https://cloud.google.com/products/#product-launch-stages\">generally\navailable</a> (GA).</p>",
-        "text": "You can publish a BigQuery Conversational Analytics agent in Gemini Enterprise. This feature is now generally available (GA)."
-      },
-      {
-        "type": "Feature",
-        "html": "<p>The\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg\"><code>AI.AGG</code> function</a>\nnow supports the <code>output_schema</code> argument, which lets you specify the schema\nof the function output as a comma-separated list of fields. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-        "text": "The AI.AGG function now supports the output_schema argument, which lets you specify the schema of the function output as a comma-separated list of fields. This feature is generally available (GA)."
       }
     ]
   }

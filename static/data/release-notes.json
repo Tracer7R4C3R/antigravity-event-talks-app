@@ -281,6 +281,11 @@
         "type": "Security",
         "html": "<p>A path traversal vulnerability in workspace directory handling and Git\nintegration was discovered in Dataform, BigQuery Studio, and Colab Enterprise.\nFor more information, see the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/security-bulletins#gcp-2026-084\">GCP-2026-084</a>\nsecurity bulletin.</p>",
         "text": "A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. For more information, see the GCP-2026-084 security bulletin."
+      },
+      {
+        "type": "Feature",
+        "html": "<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-4-neon</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
+        "text": "BigQuery generative AI functions now support the gemini-4-neon model. This model is generally available."
       }
     ]
   },
